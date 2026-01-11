@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio</title>
+    <link rel="stylesheet" href="./style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+</head>
+<body>
+    <header class="header">
+        <a href="#home" class="logo" ><span>KAMAL</span></a>
+        <ul class="nav-links">
+            <li>
+                <a href="#home">Home</a>
+            </li>
+            <li>
+                <a href="#about">About</a>
+            </li>
+            <li>
+                <a href="#projects">Projects</a>
+            </li>
+            <li>
+                <a href="#contact">Contact</a>
+            </li>
+        </ul>
+        <i id="menu-icon" onclick="showMenu()" class="fa-solid fa-list"></i>
+    </header>
+
+    <section id="home" class="home">
+        <div class="home-container">
+            <img src="./assets/img_9461.JPG" alt="">
+            <div class="info-box">
+                <div class="text">
+                     <h3>Hi, I'm</h3>
+                    <h1>Kamal Lochan Pradhan</h1>
+                    <span>Frontend Developer</span>
+                </div>
+               <div class="btn-grp">
+                <a href="./assets/kamal lochan Pradhan_resume.pdf" target="_blank" download="">
+                    <div class="btn">Download CV</div>
+                </a>
+                <a href="tel:+919876543210">
+                    <div class="btn">Contact</div>
+                </a>
+
+            </div>
+            <div class="social-sites">
+                <a href="https://www.linkedin.com/in/klpradhan2002">
+                    <i class="fa-brands fa-linkedin"></i>
+                </a>
+                <a href="https://github.com/KLpradhan2002">
+                    <i class="fa-brands fa-github"></i>
+                </a>
+                <a href="https://www.facebook.com/kamallochan.pradhan.165">
+                    <i class="fa-brands fa-facebook"></i>
+                </a>
+                <a href="https://www.instagram.com/k_l_pradhan">
+                    <i class="fa-brands fa-instagram"></i>
+                </a>
+                <a href="https://wa.me/919437755276">
+                    <i class="fa-brands fa-whatsapp"></i>
+                </a>       
+            </div>
+            </div>
+        </div>
+    </section>
+    <!-- about section -->
+    <section id="about" class="about">
+        <h1>About Me</h1>
+        <div class="about-container">   
+            <div class="about-left">
+                <div class="about-info">
+                    <h3 id="skill-btn" onclick="ChangeToSkills()">Skills</h3>
+                    <h3 id="education-btn" onclick="ChangeToEducation()">Education</h3>
+                </div>
+                <div class="about-details">
+                    <div class="skills-info">
+                            <ul>
+                                <li>C</li>
+                                <li>JAVA</li>
+                                <li>SQL</li>
+                                <li>HTML</li>
+                                <li>CSS</li>
+                                <li>JAVASCRIPT</li>
+                            </ul>
+                    </div>
+                    <div class="education-info">
+                        <ul>
+                            <li><span>2023-2025</span><br>Master In Computer Applicatin</li>
+                            <li><span>2020-2023</span><br>Bachelor Of Science In Physics</li>
+                            <li><span>2018-2020</span><br>Higher Secondary School </li>
+                            <li><span>2017-2018</span><br>Matriculation</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            <div class="about-right">
+                <img src="./assets/Wp.jpeg" alt="">
+            </div>
+        </div>
+    </section>
+    <!-- projects........ -->
+
+    <section id="projects" class="projects">
+        <h1>Projects</h1>
+        <div class="project-grid">
+            <div class="project-card p1">
+                <img src="./assets/netflixss.png" alt="">
+                <h3>Netflix-Clone</h3>
+                <p>Created a responsive and attractive frontend of Netflix</p>
+                <div class="btn-grp">
+                    <a href="https://klpradhan2002.github.io/Netflix-clone/">
+                        <div class="btn">Live Demo</div>
+                    </a>
+                    <a href="https://github.com/KLpradhan2002/Netflix-clone">
+                        <div class="btn">Github Repo</div>
+                    </a>
+                </div>
+            </div>
+            <div class="project-card p2">
+                <img src="./assets/electronicss.png" alt="">
+                <h3>Electronic Shop</h3>
+                <p>Created a responsive frontend for Electronic Shop.</p>
+                <div class="btn-grp">
+                    <a href="https://klpradhan2002.github.io/electric-ecommerce/">
+                        <div class="btn">Live Demo</div>
+                    </a>
+                    <a href="https://github.com/KLpradhan2002/electric-ecommerce">
+                        <div class="btn">Github Repo</div>
+                    </a>
+                </div>
+            </div>
+            <div class="project-card p3">
+                <img src="./assets/nightbitess.png" alt="">
+                <h3>NightBite</h3>
+                <p>Created a responsive frontend for food delivery app.</p>
+                <div class="btn-grp">
+                    <a href="https://klpradhan2002.github.io/food-deliveryapp-frontend/">
+                        <div class="btn">Live Demo</div>
+                    </a>
+                    <a href="https://github.com/KLpradhan2002/food-deliveryapp-frontend">
+                        <div class="btn">Github Repo</div>
+                    </a>
+                    
+                </div>
+            </div>
+            <div class="project-card p4">
+                <img src="./assets/chrismasss.png" alt="">
+                <h3>Christmas Org.</h3>
+                <p>Created a responsive frontend for Christmas decoration orders.</p>
+                <div class="btn-grp">
+                    <a href=" https://klpradhan2002.github.io/chritmas-org/">
+                        <div class="btn">Live Demo</div>
+                    </a>
+                    <a href="https://github.com/KLpradhan2002/chritmas-org/">
+                        <div class="btn">Github Repo</div>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="contact" id="contact">
+        <div class="input-box">
+            <h2>Contact Me</h2>
+            <div class="input">
+                <input type="text" placeholder="abc@email">
+                <i class="fa-solid fa-envelope"></i>
+            </div>
+            <button class="btn">Submit</button>
+            <div class="contact-no"><h4>Phone No:</h4>+91 9437755276</div>
+        </div>
+        
+    </section>
+    <footer>
+        <ul>
+            <li>
+                <a href="#home">Home</a>
+            </li>
+            <li>
+                <a href="#about">About</a>
+            </li>
+            <li>
+                <a href="#projects">Projects</a>
+            </li>
+            <li>
+                <a href="#contact">Contact</a>
+            </li>
+        </ul>
+        <p class="copyright">All rights Reserved|| Kamal lochan Pradhan</p>
+    </footer>
+
+
+
+    <script src="script.js"></script>
+</body>
+</html>
